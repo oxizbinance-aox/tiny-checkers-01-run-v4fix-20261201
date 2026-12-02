@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/oxizbinance-aox/tiny-checkers-01-run-v4fix-20261201/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
 [![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/oxizbinance-aox/tiny-checkers-01-run-v4fix-20261201/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
 
-A single-file checkers engine (`main.py`, 4,037 / 4,096 bytes, Python stdlib
+A single-file checkers engine (`main.py`, 4,038 / 4,096 bytes, Python stdlib
 only) for the [tiny-checkers-01-run-20261201](https://make.fun/bounty/tiny-checkers-01-run-20261201)
 competition on make.fun. It plays a whole trial against the env over HTTP,
 searching with a fixed node budget per depth — no wall clock in any decision,
@@ -39,9 +39,10 @@ engine fast enough for the trial clock.
 ## Checks
 
 - Unit tests + perft from the start position: 7 / 49 / 302 / 1469.
-- Oracle vs the referee: 0 mismatches (see the build report for the count).
-- Practice `--instances 7`: see the build report in `work/V4FIX-REPORT.md`
-  in the build workspace.
+- Oracle vs the referee: 768 positions, 0 mismatches.
+- Practice `--instances 7`: mean Elo 1170.4 (gate > 1168), slowest trial
+  236.4 s engine think, 0 timeouts, 0 nondeterministic; per-trial W-D-L
+  5-14-5, 3-16-5, 3-16-5, 6-14-4, 3-16-5, 4-16-4, 8-10-6.
 
 ## Run
 
